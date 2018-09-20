@@ -12,7 +12,7 @@ team id : 11
 partner name: K.N.V.Saiindra Kumar 
 class id: 14
 team id: 11
-wiki link: 
+wiki link: [https://github.com/Saikumar5679/Python_Deep_Learning/wiki/Lab-1](https://github.com/Saikumar5679/Python_Deep_Learning/wiki/Lab-1)
 
 
 1.)	Introduction
@@ -42,3 +42,48 @@ We created the character array to store the character string from the input we g
 ![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(74).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(74).png)
 
 ![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(75).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(75).png)
+
+Question 2
+ 	We took the two files and and read those files in to the new variable file1 and file2  and we split them and convert into the lower case and open it through write access and using looping constructs we check the files and whether they are present in one another and remove one from another.
+
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(79).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(79).png)
+
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(80).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(80).png)
+
+QUESTION 3
+	In this program we considered two lists who are attending the python class and web class and using the asymmetric difference we can separate the list and print the list.
+
+
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(77).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(77).png)
+
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(78).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(78).png)
+
+QUESTION 4
+	In this question we created Hospital class, doctor class, patient class and clerk class, book class, using the inheritance and multiple inheritance concepts we mapped the parameters and finally we defined the list and append the objects by creating instances of all the classes.
+
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(80).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(80).png)
+
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(82).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(82).png)
+
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(84).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(84).png)
+
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(85).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(85).png)
+
+QUESTION 5
+In this question we imported the url using request library and assign a link to the variable and open the link and using the parser we parsed the page in the wiki page and stored in the table by looping all the elements in the tr and td  tags.
+
+
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(86).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(86).png)
+
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(87).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(87).png)
+
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(88).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(88).png)
+
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(89).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(89).png)
+
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(90).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(90).png)
+
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(91).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(91).png)
+
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(92).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(92).png)
+
