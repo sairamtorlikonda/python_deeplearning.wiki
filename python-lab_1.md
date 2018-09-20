@@ -61,7 +61,7 @@ QUESTION 3
 QUESTION 4
 	In this question we created Hospital class, doctor class, patient class and clerk class, book class, using the inheritance and multiple inheritance concepts we mapped the parameters and finally we defined the list and append the objects by creating instances of all the classes.
 
-![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(80).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(80).png)
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(81).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(81).png)
 
 ![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(82).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(82).png)
 
