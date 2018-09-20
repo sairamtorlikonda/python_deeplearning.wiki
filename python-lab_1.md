@@ -39,6 +39,6 @@ We used class, constructor, inheritance, multiple inheritance and object-oriente
 Question 1
 We created the character array to store the character string from the input we gave in and it parses one letter by letter and stores it finally in the count variable and we displayed the string[index] and we displayed the non-repeated character.
 
-[https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(74).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(74).png)
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(74).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(74).png)
 
-[https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(75).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(75).png)
+![https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(75).png](https://github.com/sairamtorlikonda/python_deeplearning/blob/master/labs/lab1/documentation/Screenshot%20(75).png)
